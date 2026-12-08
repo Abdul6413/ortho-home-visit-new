@@ -7,7 +7,6 @@ import StructuredData from "@/components/StructuredData";
 import BookButton from "@/components/BookButton";
 import CallButton from "@/components/CallButton";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import EmergencyNotice from "@/components/EmergencyNotice";
 import Photo from "@/components/Photo";
 import { IMAGES } from "@/lib/images";
 import ServicePageView from "@/components/ServicePageView";
@@ -66,7 +65,6 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
             <Link href="/faq" className="font-semibold text-brand-700 underline">read the FAQs</Link>. Care depends on a proper assessment of the injury, and results vary from person to person.
           </p>
 
-          <EmergencyNotice />
 
           <h2>Other services</h2>
           <ul className="grid gap-2 sm:grid-cols-2">

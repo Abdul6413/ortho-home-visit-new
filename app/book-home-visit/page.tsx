@@ -3,7 +3,6 @@ import PageHeader from "@/components/PageHeader";
 import BookingForm from "@/components/BookingForm";
 import CallButton from "@/components/CallButton";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import EmergencyNotice from "@/components/EmergencyNotice";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -32,7 +31,6 @@ export default function BookPage() {
             <h2 className="text-base font-semibold text-navy-900">Your privacy</h2>
             <p className="mt-2">Your details are used only to arrange this visit. They are never sent to analytics tools.</p>
           </div>
-          <EmergencyNotice />
         </aside>
       </div>
     </>

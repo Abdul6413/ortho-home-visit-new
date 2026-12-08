@@ -480,7 +480,4 @@ export const FAQS = [
 
 export const TIME_SLOTS = ["Morning (9 am – 12 pm)", "Afternoon (12 pm – 4 pm)", "Evening (4 pm – 8 pm)", "Flexible"];
 
-export const MEDICAL_DISCLAIMER =
-  "The information on this website is for general awareness and does not replace professional medical advice, diagnosis or treatment. Always consult a qualified doctor about your health. In an emergency, go to the nearest hospital or call 112.";
-
 export const LAST_UPDATED = "10 October 2026";

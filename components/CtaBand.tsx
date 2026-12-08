@@ -2,7 +2,15 @@ import BookButton from "./BookButton";
 import CallButton from "./CallButton";
 import WhatsAppButton from "./WhatsAppButton";
 
-export default function CtaBand({ location = "cta_band" }: { location?: string }) {
+type CtaBandProps = {
+  location?: string;
+  showWhatsApp?: boolean;
+};
+
+export default function CtaBand({
+  location = "cta_band",
+  showWhatsApp = true,
+}: CtaBandProps) {
   return (
     <section aria-labelledby="cta-heading" className="section">
       <div className="container-page">
@@ -16,7 +24,7 @@ export default function CtaBand({ location = "cta_band" }: { location?: string }
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <BookButton location={location} />
             <CallButton location={location} />
-            <WhatsAppButton location={location} />
+            {showWhatsApp && <WhatsAppButton location={location} />}
           </div>
         </div>
       </div>

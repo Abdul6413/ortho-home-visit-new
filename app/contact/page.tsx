@@ -4,7 +4,6 @@ import PageHeader from "@/components/PageHeader";
 import CallButton from "@/components/CallButton";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import BookButton from "@/components/BookButton";
-import EmergencyNotice from "@/components/EmergencyNotice";
 import { buildMetadata } from "@/lib/seo";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { formatPhone, siteConfig, whatsappHref } from "@/lib/site-config";
@@ -40,7 +39,6 @@ export default function ContactPage() {
             <p className="mt-2 text-slate-700">Share your area, preferred date and a short description and we will get back to you.</p>
             <div className="mt-5"><BookButton location="contact" /></div>
           </div>
-          <EmergencyNotice />
         </div>
       </div>
     </>

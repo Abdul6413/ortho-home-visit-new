@@ -32,7 +32,7 @@ export default function HomePage() {
       <SeoBlock />
       <ServiceAreas />
       <Testimonials />
-      <CtaBand />
+      <CtaBand showWhatsApp={false} />
       <FAQ limit={5} />
       <p className="bg-navy-50 pb-14 text-center"><Link href="/faq" className="font-semibold text-brand-700 underline">See all frequently asked questions</Link></p>
     </>

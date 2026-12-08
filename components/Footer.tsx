@@ -59,7 +59,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-page flex flex-col gap-3 py-6 pb-24 text-xs text-navy-200 md:flex-row md:items-center md:justify-between md:pb-6">
           <p>© {year} {displayName()}. All rights reserved.</p>
-          <p className="max-w-xl">Information on this site is for general awareness and is not a substitute for professional medical advice. In an emergency call 112.</p>
+          <p>Developed by <a href="https://www.webgene.in/" target="_blank" rel="noopener noreferrer" className="font-semibold text-white hover:underline">WebGene Innovations</a></p>
           <p className="flex gap-4">
             <Link href="/privacy-policy" className="hover:text-white hover:underline">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white hover:underline">Terms</Link>
